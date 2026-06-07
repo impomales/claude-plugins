@@ -1,4 +1,4 @@
-name: Validate Plugins
+name: Validate Marketplace
 
 on:
   pull_request:
@@ -16,23 +16,3 @@ jobs:
 
       - name: Validate marketplace manifest
         run: claude plugin validate --strict .
-
-      - name: Validate each plugin
-        run: |
-          for plugin_dir in plugins/*/; do
-            echo "--- Validating $plugin_dir ---"
-            claude plugin validate --strict "$plugin_dir"
-          done
-
-      - name: Check version consistency
-        run: |
-          for plugin_dir in plugins/*/; do
-            plugin_name=$(basename "$plugin_dir")
-            plugin_version=$(jq -r '.version' "$plugin_dir/.claude-plugin/plugin.json")
-            marketplace_version=$(jq -r ".plugins[] | select(.name == \"$plugin_name\") | .version" .claude-plugin/marketplace.json)
-            if [ "$plugin_version" != "$marketplace_version" ]; then
-              echo "ERROR: Version mismatch for $plugin_name: plugin.json=$plugin_version, marketplace.json=$marketplace_version"
-              exit 1
-            fi
-            echo "$plugin_name: v$plugin_version (consistent)"
-          done

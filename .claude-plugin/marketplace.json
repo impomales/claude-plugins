@@ -9,8 +9,12 @@
     {
       "name": "pulse",
       "description": "Automatic development progress tracking via Trello",
-      "source": "./plugins/pulse",
-      "version": "0.1.0",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/impomales/pulse.git",
+        "sha": "61358902c580873f2a17f8094a3432ec27d87f14"
+      },
+      "version": null,
       "category": "productivity",
       "tags": ["trello", "tracking", "superpowers", "progress"]
     }
