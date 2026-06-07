@@ -1,0 +1,18 @@
+{
+  "name": "impomales-plugins",
+  "description": "Personal Claude Code plugins by Isaias Pomales",
+  "owner": {
+    "name": "Isaias Pomales",
+    "url": "https://github.com/impomales"
+  },
+  "plugins": [
+    {
+      "name": "pulse",
+      "description": "Automatic development progress tracking via Trello",
+      "source": "./plugins/pulse",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": ["trello", "tracking", "superpowers", "progress"]
+    }
+  ]
+}

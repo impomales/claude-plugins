@@ -1,0 +1,9 @@
+{
+  "name": "pulse",
+  "description": "Automatic development progress tracking via Trello",
+  "version": "0.1.0",
+  "author": {
+    "name": "Isaias Pomales",
+    "email": "impomales@gmail.com"
+  }
+}
