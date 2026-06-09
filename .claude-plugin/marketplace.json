@@ -12,11 +12,16 @@
       "source": {
         "source": "url",
         "url": "https://github.com/impomales/pulse.git",
-        "sha": "61358902c580873f2a17f8094a3432ec27d87f14"
+        "sha": "418ad3d7dd0b6bbd0b3035b4f105cd4f104c3eb4"
       },
       "version": "0.1.0",
       "category": "productivity",
-      "tags": ["trello", "tracking", "superpowers", "progress"]
+      "tags": [
+        "trello",
+        "tracking",
+        "superpowers",
+        "progress"
+      ]
     }
   ]
 }
