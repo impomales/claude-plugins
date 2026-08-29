@@ -8,13 +8,13 @@
   "plugins": [
     {
       "name": "pulse",
-      "description": "Automatic development progress tracking via Trello",
+      "description": "Development continuity and Trello progress tracking for Claude Code.",
       "source": {
         "source": "url",
         "url": "https://github.com/impomales/pulse.git",
-        "sha": "04d9318454d43a1f3f29e871cdf9b9faede1df4b"
+        "sha": "a8acd3f67f0c87e276c8f75e4d34c2833bc1c57d"
       },
-      "version": "0.2.0",
+      "version": "0.3.0",
       "category": "productivity",
       "tags": [
         "trello",
