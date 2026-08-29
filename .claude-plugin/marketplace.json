@@ -12,7 +12,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/impomales/pulse.git",
-        "sha": "a8acd3f67f0c87e276c8f75e4d34c2833bc1c57d"
+        "sha": "ecd5ddfecf6d3b7970e85dd9efd3f96e9e3606af"
       },
       "version": "0.3.0",
       "category": "productivity",
